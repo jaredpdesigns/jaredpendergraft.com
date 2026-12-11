@@ -6,7 +6,6 @@
     "genre": "Electronic",
     "id": 6794202148,
     "name": "No Bad Memories",
-    "playCount": 4,
     "releaseDate": "2026-10-16",
     "trackCount": 31,
     "url": "https://music.apple.com/us/album/6794202148"
@@ -18,7 +17,6 @@
     "genre": "Alternative",
     "id": 1874686862,
     "name": "WIRED",
-    "playCount": 1,
     "releaseDate": "2026-05-08",
     "trackCount": 12,
     "url": "https://music.apple.com/us/album/1874686862"
@@ -30,7 +28,6 @@
     "genre": "Alternative",
     "id": 1872842313,
     "name": "everyone for ten minutes",
-    "playCount": 2,
     "releaseDate": "2026-05-22",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1872842313"
@@ -42,7 +39,6 @@
     "genre": "Alternative",
     "id": 1895408368,
     "name": "Anatomy Of A Brief Romance",
-    "playCount": 2,
     "releaseDate": "2026-09-11",
     "trackCount": 14,
     "url": "https://music.apple.com/us/album/1895408368"
@@ -54,10 +50,20 @@
     "genre": "Electronic",
     "id": 1890015523,
     "name": "Inferno",
-    "playCount": 5,
     "releaseDate": "2026-05-29",
     "trackCount": 18,
     "url": "https://music.apple.com/us/album/1890015523"
+  },
+  {
+    "artistName": "Bonobo",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/e0/b9/fa/e0b9fad3-a9d9-8eb6-f757-dd55cc46deff/OBJECT_PROXY65fa7829-4e3a-4537-a263-fb2987b16748_KEY_FRAME_OUTPUT_0_OBJECT_PROXY65fa7829-4e3a-4537-a263-fb2987b16748.png/600x600bb.jpg",
+    "dateAdded": "2026-09-11T05:22:57Z",
+    "genre": "Electronic",
+    "id": 1895659203,
+    "name": "Distance in Static",
+    "releaseDate": "2026-09-11",
+    "trackCount": 14,
+    "url": "https://music.apple.com/us/album/1895659203"
   },
   {
     "artistName": "Cannons",
@@ -66,7 +72,6 @@
     "genre": "Alternative",
     "id": 1870989672,
     "name": "Everything Glows",
-    "playCount": 1,
     "releaseDate": "2026-03-27",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1870989672"
@@ -78,7 +83,6 @@
     "genre": "Electronic",
     "id": 1846189472,
     "name": "A Love For Strangers",
-    "playCount": 3,
     "releaseDate": "2026-02-13",
     "trackCount": 12,
     "url": "https://music.apple.com/us/album/1846189472"
@@ -90,7 +94,6 @@
     "genre": "Electronic",
     "id": 6795690854,
     "name": "Ball of Light",
-    "playCount": 1,
     "releaseDate": "2026-09-11",
     "trackCount": 12,
     "url": "https://music.apple.com/us/album/6795690854"
@@ -102,7 +105,6 @@
     "genre": "Electronic",
     "id": 1849916838,
     "name": "Butterfly",
-    "playCount": 4,
     "releaseDate": "2026-02-06",
     "trackCount": 16,
     "url": "https://music.apple.com/us/album/1849916838"
@@ -114,7 +116,6 @@
     "genre": "Alternative",
     "id": 1878362451,
     "name": "I Built You a Tower",
-    "playCount": 2,
     "releaseDate": "2026-06-05",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1878362451"
@@ -126,7 +127,6 @@
     "genre": "Alternative",
     "id": 1839040855,
     "name": "Secret Love",
-    "playCount": 3,
     "releaseDate": "2026-01-09",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1839040855"
@@ -138,7 +138,6 @@
     "genre": "Alternative",
     "id": 6792085051,
     "name": "Dopamine Chamber",
-    "playCount": 3,
     "releaseDate": "2026-10-16",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/6792085051"
@@ -150,7 +149,6 @@
     "genre": "Alternative",
     "id": 1840399886,
     "name": "Boycott Heaven",
-    "playCount": 4,
     "releaseDate": "2026-01-23",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1840399886"
@@ -162,7 +160,6 @@
     "genre": "Dance",
     "id": 1890298647,
     "name": "Alexandra Palace, London, Feb 27, 2026 (DJ Mix)",
-    "playCount": 2,
     "releaseDate": "2026-02-27",
     "trackCount": 27,
     "url": "https://music.apple.com/us/album/1890298647"
@@ -174,7 +171,6 @@
     "genre": "Alternative",
     "id": 1837237742,
     "name": "The Mountain",
-    "playCount": 6,
     "releaseDate": "2026-02-27",
     "trackCount": 15,
     "url": "https://music.apple.com/us/album/1837237742"
@@ -186,7 +182,6 @@
     "genre": "Indie Rock",
     "id": 1880484160,
     "name": "For Love of Grace & the Hereafter",
-    "playCount": 2,
     "releaseDate": "2026-05-29",
     "trackCount": 12,
     "url": "https://music.apple.com/us/album/1880484160"
@@ -198,7 +193,6 @@
     "genre": "Alternative",
     "id": 1862353780,
     "name": "Trying Times",
-    "playCount": 2,
     "releaseDate": "2026-03-13",
     "trackCount": 13,
     "url": "https://music.apple.com/us/album/1862353780"
@@ -210,10 +204,31 @@
     "genre": "Alternative",
     "id": 1839918836,
     "name": "I Used to Go to This Bar",
-    "playCount": 3,
     "releaseDate": "2026-01-30",
     "trackCount": 9,
     "url": "https://music.apple.com/us/album/1839918836"
+  },
+  {
+    "artistName": "Jungle",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/be/f6/48/bef64814-3ddc-745d-ce92-064af7913333/OBJECT_PROXYe370e638-e006-4fa7-afd6-506ce031a7e4_KEY_FRAME_OUTPUT_0_OBJECT_PROXYe370e638-e006-4fa7-afd6-506ce031a7e4.png/600x600bb.jpg",
+    "dateAdded": "2026-08-14T04:09:27Z",
+    "genre": "Pop",
+    "id": 1886730527,
+    "name": "Sunshine",
+    "releaseDate": "2026-08-14",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1886730527"
+  },
+  {
+    "artistName": "Kaitlyn Aurelia Smith",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/d7/85/5ed78531-b57c-8fbc-8f41-dcfb12e16849/3663729437259_cover.jpg/600x600bb.jpg",
+    "dateAdded": "2026-10-02T04:33:40Z",
+    "genre": "Electronic",
+    "id": 1890182100,
+    "name": "RUIN: It's Not Just Music",
+    "releaseDate": "2026-10-02",
+    "trackCount": 9,
+    "url": "https://music.apple.com/us/album/1890182100"
   },
   {
     "artistName": "Kevin Morby",
@@ -222,7 +237,6 @@
     "genre": "Alternative",
     "id": 1870715298,
     "name": "Little Wide Open",
-    "playCount": 1,
     "releaseDate": "2026-05-15",
     "trackCount": 13,
     "url": "https://music.apple.com/us/album/1870715298"
@@ -234,7 +248,6 @@
     "genre": "Alternative",
     "id": 1862223497,
     "name": "FENIAN",
-    "playCount": 4,
     "releaseDate": "2026-05-01",
     "trackCount": 14,
     "url": "https://music.apple.com/us/album/1862223497"
@@ -246,7 +259,6 @@
     "genre": "Pop",
     "id": 1853069628,
     "name": "COSMIC OPERA ACT I",
-    "playCount": 2,
     "releaseDate": "2026-01-30",
     "trackCount": 12,
     "url": "https://music.apple.com/us/album/1853069628"
@@ -258,7 +270,6 @@
     "genre": "Electronic",
     "id": 1846226728,
     "name": "Paradises",
-    "playCount": 3,
     "releaseDate": "2026-03-20",
     "trackCount": 16,
     "url": "https://music.apple.com/us/album/1846226728"
@@ -270,10 +281,20 @@
     "genre": "Singer/Songwriter",
     "id": 6800843212,
     "name": "Room 12",
-    "playCount": 1,
     "releaseDate": "2026-09-02",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/6800843212"
+  },
+  {
+    "artistName": "Medium Build",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/25/fa/fd25fa72-168b-9843-038e-92812ea73274/26UMGIM78183.rgb.jpg/600x600bb.jpg",
+    "dateAdded": "2026-09-05T03:24:08Z",
+    "genre": "Alternative",
+    "id": 6781848299,
+    "name": "King of Having Fun",
+    "releaseDate": "2026-09-04",
+    "trackCount": 14,
+    "url": "https://music.apple.com/us/album/6781848299"
   },
   {
     "artistName": "Medium Build",
@@ -282,7 +303,6 @@
     "genre": "Alternative",
     "id": 1884444861,
     "name": "takeaways",
-    "playCount": 1,
     "releaseDate": "2026-03-27",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1884444861"
@@ -294,7 +314,6 @@
     "genre": "Alternative",
     "id": 1860622550,
     "name": "Nothing's About to Happen to Me",
-    "playCount": 5,
     "releaseDate": "2026-02-27",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1860622550"
@@ -306,7 +325,6 @@
     "genre": "Alternative",
     "id": 1885991734,
     "name": "An Eraser And A Maze",
-    "playCount": 4,
     "releaseDate": "2026-06-05",
     "trackCount": 15,
     "url": "https://music.apple.com/us/album/1885991734"
@@ -318,10 +336,20 @@
     "genre": "Alternative",
     "id": 6781051268,
     "name": "Lost Weekend",
-    "playCount": 5,
     "releaseDate": "2026-08-14",
     "trackCount": 16,
     "url": "https://music.apple.com/us/album/6781051268"
+  },
+  {
+    "artistName": "Protomartyr",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/dd/cc/8cddcc79-f688-f2c3-8bae-0f4d839a4b0a/887828057160.png/600x600bb.jpg",
+    "dateAdded": "2026-12-04T20:26:08Z",
+    "genre": "Alternative",
+    "id": 6783429344,
+    "name": "Hotel Usona",
+    "releaseDate": "2026-09-25",
+    "trackCount": 9,
+    "url": "https://music.apple.com/us/album/6783429344"
   },
   {
     "artistName": "Ratboys",
@@ -330,7 +358,6 @@
     "genre": "Alternative",
     "id": 1844710034,
     "name": "Singin’ to an Empty Chair",
-    "playCount": 2,
     "releaseDate": "2026-02-06",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1844710034"
@@ -342,7 +369,6 @@
     "genre": "Pop",
     "id": 1852752613,
     "name": "Sexistential",
-    "playCount": 2,
     "releaseDate": "2026-03-27",
     "trackCount": 9,
     "url": "https://music.apple.com/us/album/1852752613"
@@ -354,7 +380,6 @@
     "genre": "Alternative",
     "id": 1876952750,
     "name": "American Stories",
-    "playCount": 3,
     "releaseDate": "2026-05-15",
     "trackCount": 9,
     "url": "https://music.apple.com/us/album/1876952750"
@@ -366,10 +391,20 @@
     "genre": "R&B/Soul",
     "id": 1867311494,
     "name": "Chapter 1",
-    "playCount": 2,
     "releaseDate": "2026-01-09",
     "trackCount": 10,
     "url": "https://music.apple.com/us/album/1867311494"
+  },
+  {
+    "artistName": "Slow Pulp",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/23/87/af2387f9-b84c-0664-54ae-fc67f35be87a/0045778817160.png/600x600bb.jpg",
+    "dateAdded": "2026-09-18T04:45:58Z",
+    "genre": "Alternative",
+    "id": 6769823972,
+    "name": "Melodie",
+    "releaseDate": "2026-09-18",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/6769823972"
   },
   {
     "artistName": "Stephen Sanchez",
@@ -378,7 +413,6 @@
     "genre": "Pop",
     "id": 1880197844,
     "name": "LOVE, LOVE, LOVE",
-    "playCount": 1,
     "releaseDate": "2026-05-08",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1880197844"
@@ -390,7 +424,6 @@
     "genre": "Alternative",
     "id": 6769128428,
     "name": "Ow ∞",
-    "playCount": 2,
     "releaseDate": "2026-09-11",
     "trackCount": 12,
     "url": "https://music.apple.com/us/album/6769128428"
@@ -402,7 +435,6 @@
     "genre": "Alternative",
     "id": 1884691014,
     "name": "Sungazer",
-    "playCount": 2,
     "releaseDate": "2026-07-10",
     "trackCount": 11,
     "url": "https://music.apple.com/us/album/1884691014"
@@ -414,10 +446,20 @@
     "genre": "Alternative",
     "id": 6804021807,
     "name": "NEVER ENOUGH: VERSIONS",
-    "playCount": 3,
     "releaseDate": "2026-08-28",
     "trackCount": 36,
     "url": "https://music.apple.com/us/album/6804021807"
+  },
+  {
+    "artistName": "underscores",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/e9/68/34e9680c-152b-9fc6-07e7-8f253e76d8f2/810090098852_Cover.jpg/600x600bb.jpg",
+    "dateAdded": "2026-12-08T03:58:36Z",
+    "genre": "Pop",
+    "id": 1878382378,
+    "name": "U",
+    "releaseDate": "2026-03-20",
+    "trackCount": 9,
+    "url": "https://music.apple.com/us/album/1878382378"
   },
   {
     "artistName": "Yeah Yeah Yeahs",
@@ -426,9 +468,19 @@
     "genre": "Alternative",
     "id": 6800075031,
     "name": "Hidden in Pieces: Live",
-    "playCount": 1,
     "releaseDate": "2026-09-25",
     "trackCount": 22,
     "url": "https://music.apple.com/us/album/6800075031"
+  },
+  {
+    "artistName": "yeule",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/ad/ad/47/adad470f-36be-a73c-a50b-b0479df6300a/rvop_842d094c_5ce3e02157fe45288123af7f0364bae2_KEY_FRAME_OUTPUT_0.png/600x600bb.jpg",
+    "dateAdded": "2026-12-04T05:43:14Z",
+    "genre": "Alternative",
+    "id": 6828676997,
+    "name": "a+e - EP",
+    "releaseDate": "2026-12-04",
+    "trackCount": 5,
+    "url": "https://music.apple.com/us/album/6828676997"
   }
 ]

@@ -1,0 +1,199 @@
+[
+  {
+    "artistName": "Angel Olsen",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/80/0f/30800ffa-f303-9af5-17e7-7f21be89b91b/656605234465.jpg/600x600bb.jpg",
+    "dateAdded": "2019-10-04T06:01:09Z",
+    "genre": "Alternative",
+    "id": 1472009368,
+    "name": "All Mirrors",
+    "releaseDate": "2019-10-04",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1472009368"
+  },
+  {
+    "artistName": "Better Oblivion Community Center",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/84/59/b2/8459b2c1-7bc0-cd5c-774e-f5343598bf8f/656605148861.jpg/600x600bb.jpg",
+    "dateAdded": "2019-01-25T06:44:42Z",
+    "genre": "Indie Rock",
+    "id": 1445912481,
+    "name": "Better Oblivion Community Center",
+    "releaseDate": "2019-01-24",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1445912481"
+  },
+  {
+    "artistName": "Big Thief",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/1e/68/441e686c-9276-b50c-ad68-f7d3e2d53b38/cover.jpg/600x600bb.jpg",
+    "dateAdded": "2019-11-05T18:34:05Z",
+    "genre": "Alternative",
+    "id": 1473012904,
+    "name": "Two Hands",
+    "releaseDate": "2019-10-11",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1473012904"
+  },
+  {
+    "artistName": "Billie Eilish",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/37/d1/1a37d1b1-8508-54f2-f541-bf4e437dda76/19UMGIM05028.rgb.jpg/600x600bb.jpg",
+    "dateAdded": "2019-03-29T18:13:35Z",
+    "genre": "Alternative",
+    "id": 1450695723,
+    "name": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "releaseDate": "2019-03-29",
+    "trackCount": 14,
+    "url": "https://music.apple.com/us/album/1450695723"
+  },
+  {
+    "artistName": "Brutus",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/f2/e7/47f2e748-22e1-429a-de37-2340087a1a06/114092.jpg/600x600bb.jpg",
+    "dateAdded": "2024-11-15T00:36:14Z",
+    "genre": "Rock",
+    "id": 1808575284,
+    "name": "Nest",
+    "releaseDate": "2019-03-29",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1808575284"
+  },
+  {
+    "artistName": "Danger Mouse & Karen O",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cd/3c/84/cd3c8404-9aef-06ae-a6e5-fe86aff8eef3/4050538470222.jpg/600x600bb.jpg",
+    "dateAdded": "2019-03-15T05:47:30Z",
+    "genre": "Alternative",
+    "id": 1456154661,
+    "name": "Lux Prima",
+    "releaseDate": "2019-03-15",
+    "trackCount": 9,
+    "url": "https://music.apple.com/us/album/1456154661"
+  },
+  {
+    "artistName": "The Early November",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2f/a0/6d/2fa06d59-9a4a-3d87-34fc-8b5ee303444f/4050538427356.jpg/600x600bb.jpg",
+    "dateAdded": "2019-09-27T05:10:08Z",
+    "genre": "Rock",
+    "id": 1472291123,
+    "name": "Lilac",
+    "releaseDate": "2019-09-27",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1472291123"
+  },
+  {
+    "artistName": "FKA twigs",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/90/ea/f590eabf-d737-e907-338b-73148d9fc898/889030019158.png/600x600bb.jpg",
+    "dateAdded": "2019-11-08T05:40:16Z",
+    "genre": "Electronic",
+    "id": 1477652618,
+    "name": "MAGDALENE",
+    "releaseDate": "2019-11-08",
+    "trackCount": 9,
+    "url": "https://music.apple.com/us/album/1477652618"
+  },
+  {
+    "artistName": "Hot Chip",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/cb/b1/d6cbb1d0-d029-c312-3b9b-b74e6512eb83/887828037568.png/600x600bb.jpg",
+    "dateAdded": "2019-06-21T05:32:28Z",
+    "genre": "Electronic",
+    "id": 1455652358,
+    "name": "A Bath Full of Ecstasy",
+    "releaseDate": "2019-06-21",
+    "trackCount": 9,
+    "url": "https://music.apple.com/us/album/1455652358"
+  },
+  {
+    "artistName": "James Blake",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/00/41/be00414f-e15d-a689-fe2b-89b156cc66e0/00602577391231.rgb.jpg/600x600bb.jpg",
+    "dateAdded": "2019-01-18T06:44:52Z",
+    "genre": "Electronic",
+    "id": 1447513857,
+    "name": "Assume Form",
+    "releaseDate": "2019-01-18",
+    "trackCount": 12,
+    "url": "https://music.apple.com/us/album/1447513857"
+  },
+  {
+    "artistName": "Kishi Bashi",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ca/1a/24/ca1a2493-da23-b1d7-bad4-e1e35abc0ea3/dj.eidxhubm.jpg/600x600bb.jpg",
+    "dateAdded": "2019-06-02T19:07:16Z",
+    "genre": "Indie Pop",
+    "id": 1453228182,
+    "name": "Omoiyari",
+    "releaseDate": "2019-05-31",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1453228182"
+  },
+  {
+    "artistName": "Local Natives",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/1e/53/d21e5398-ce18-09ba-d133-7ccb4f4929ec/19CRGIM08830.rgb.jpg/600x600bb.jpg",
+    "dateAdded": "2019-04-26T05:32:30Z",
+    "genre": "Alternative",
+    "id": 1454406861,
+    "name": "Violet Street",
+    "releaseDate": "2019-04-26",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1454406861"
+  },
+  {
+    "artistName": "The National",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/4d/77/2a/4d772ae1-e4b4-166d-5602-9672bcf3d0b5/Job5b3e5322-8360-4d75-9033-3a353d270eec-146820038-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_273846903_1384098336-Time1679304699250.png/600x600bb.jpg",
+    "dateAdded": "2019-03-15T05:50:56Z",
+    "genre": "Alternative",
+    "id": 1453848132,
+    "name": "I Am Easy to Find",
+    "releaseDate": "2019-05-17",
+    "trackCount": 16,
+    "url": "https://music.apple.com/us/album/1453848132"
+  },
+  {
+    "artistName": "PUP",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ee/8a/20/ee8a2080-5e09-7341-fbdc-f861ddcab01d/4050538469783.jpg/600x600bb.jpg",
+    "dateAdded": "2019-04-05T21:58:41Z",
+    "genre": "Alternative",
+    "id": 1457237734,
+    "name": "Morbid Stuff",
+    "releaseDate": "2019-04-05",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1457237734"
+  },
+  {
+    "artistName": "Sharon Van Etten",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/00/06/f3/0006f34f-a5cf-a6bf-edbe-62b826faf64c/dj.srbbhdke.jpg/600x600bb.jpg",
+    "dateAdded": "2019-06-25T17:09:59Z",
+    "genre": "Alternative",
+    "id": 1436857685,
+    "name": "Remind Me Tomorrow",
+    "releaseDate": "2019-01-18",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1436857685"
+  },
+  {
+    "artistName": "Toro y Moi",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9c/bb/36/9cbb362c-03bc-8a65-cc80-62c38039eeaf/65468.jpg/600x600bb.jpg",
+    "dateAdded": "2019-01-18T06:39:31Z",
+    "genre": "Electronic",
+    "id": 1583616655,
+    "name": "Outer Peace",
+    "releaseDate": "2019-01-18",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1583616655"
+  },
+  {
+    "artistName": "Tycho",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/aa/e6/2e/aae62e55-82ce-faf9-f2af-f96fe08c9282/3370.jpg/600x600bb.jpg",
+    "dateAdded": "2020-02-28T07:21:22Z",
+    "genre": "Electronic",
+    "name": "Weather",
+    "releaseDate": "2019-04-16",
+    "trackCount": 11,
+    "url": ""
+  },
+  {
+    "artistName": "Vampire Weekend",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/7a/cf/17/7acf17a8-612a-61c0-acd5-421f13b5a58b/Job64edc33a-5d3c-4cb2-91a8-1e59ea892871-166937128-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_324602078_1751633689-Time1714060804659.png/600x600bb.jpg",
+    "dateAdded": "2020-02-28T07:20:14Z",
+    "genre": "Alternative",
+    "id": 1499164996,
+    "name": "Father of the Bride (Deluxe)",
+    "releaseDate": "2019-05-03",
+    "trackCount": 21,
+    "url": "https://music.apple.com/us/album/1499164996"
+  }
+]

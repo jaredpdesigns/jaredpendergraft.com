@@ -1,0 +1,216 @@
+[
+  {
+    "artistName": "The Avalanches",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/57/fe/e8/57fee87d-da22-3873-4a1e-477167bdf504/UMG_cvrart_00602547979292_01_RGB72_1800x1800_16UMGIM31859.jpg/600x600bb.jpg",
+    "dateAdded": "2016-07-23T08:39:35Z",
+    "genre": "Alternative",
+    "name": "Wildflower",
+    "releaseDate": "2016-07-01",
+    "trackCount": 22,
+    "url": ""
+  },
+  {
+    "artistName": "Banks & Steelz",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/16/0a/99/160a999d-6023-19e3-a00a-411aae3baedb/OBJECT_PROXYf459d0e6-8ddb-4db8-b2a8-444a47ee5530_KEY_FRAME_OUTPUT_0_OBJECT_PROXYf459d0e6-8ddb-4db8-b2a8-444a47ee5530.png/600x600bb.jpg",
+    "dateAdded": "2016-08-26T06:32:10Z",
+    "genre": "Alternative",
+    "id": 1119641169,
+    "name": "Anything But Words",
+    "releaseDate": "2016-08-26",
+    "trackCount": 12,
+    "url": "https://music.apple.com/us/album/1119641169"
+  },
+  {
+    "artistName": "Bear vs. Shark",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6f/4a/5d/6f4a5dda-319d-271d-6189-f9ab4be41894/886446042886.jpg/600x600bb.jpg",
+    "dateAdded": "2016-09-29T00:21:51Z",
+    "genre": "Alternative",
+    "id": 1141765451,
+    "name": "Right Now You're in the Best of Hands / Terrorhawk (Remastered)",
+    "releaseDate": "2016-09-09",
+    "trackCount": 28,
+    "url": "https://music.apple.com/us/album/1141765451"
+  },
+  {
+    "artistName": "Benjamin Clementine",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/d0/06/15/d0061557-8e6c-5bab-40b2-3e5bf31446af/UMG_cvrart_00602547874375_01_RGB72_1500x1500_15UMGIM47786.jpg/600x600bb.jpg",
+    "dateAdded": "2016-06-17T17:44:27Z",
+    "genre": "Alternative",
+    "id": 1440836362,
+    "name": "At Least for Now (Deluxe)",
+    "releaseDate": "2016-04-08",
+    "trackCount": 15,
+    "url": "https://music.apple.com/us/album/1440836362"
+  },
+  {
+    "artistName": "Benny Hester",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/21/03/1a/21031ab8-9f2a-6d67-30f1-45ae8e581b46/886445702798.jpg/600x600bb.jpg",
+    "dateAdded": "2018-07-26T06:28:29Z",
+    "genre": "Psychedelic",
+    "id": 1075534705,
+    "name": "Benny...",
+    "releaseDate": "2016-02-19",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1075534705"
+  },
+  {
+    "artistName": "Childish Gambino",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/3c/d7/f13cd7ab-7319-028a-8807-5991d0b308d4/0044003187658_Cover.jpg/600x600bb.jpg",
+    "dateAdded": "2016-12-02T06:54:21Z",
+    "genre": "Hip-Hop/Rap",
+    "id": 1771719334,
+    "name": "\"Awaken, My Love!\"",
+    "releaseDate": "2016-12-02",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1771719334"
+  },
+  {
+    "artistName": "David Bowie",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/97/41/e8/9741e8d2-ad3d-c060-8fd5-f3a8316935c6/Job15f840d5-bcca-4826-847e-708e53c1cb0e-203275300-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_397475083_2340885495-Time1758023383896.png/600x600bb.jpg",
+    "dateAdded": "2016-01-08T20:18:34Z",
+    "genre": "Rock",
+    "id": 1676286487,
+    "name": "Blackstar",
+    "releaseDate": "2016-01-08",
+    "trackCount": 8,
+    "url": "https://music.apple.com/us/album/1676286487"
+  },
+  {
+    "artistName": "Everything Everything",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/8f/f0/b7/8ff0b7c0-8fb5-df9a-2de7-693ac46bff46/850477007145.jpg/600x600bb.jpg",
+    "dateAdded": "2016-08-25T23:33:36Z",
+    "genre": "Alternative",
+    "id": 1135475796,
+    "name": "Get To Heaven (Deluxe Version)",
+    "releaseDate": "2016-02-26",
+    "trackCount": 17,
+    "url": "https://music.apple.com/us/album/1135475796"
+  },
+  {
+    "artistName": "James Blake",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/0d/0a/57/0d0a5797-661d-fa71-6f10-471c0ad96e58/UMG_cvrart_00602547933294_01_RGB72_1800x1800_16UMGIM23893.jpg/600x600bb.jpg",
+    "dateAdded": "2016-05-06T06:19:57Z",
+    "genre": "Electronic",
+    "name": "The Colour in Anything",
+    "releaseDate": "2016-05-06",
+    "trackCount": 17,
+    "url": ""
+  },
+  {
+    "artistName": "Justice",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/26/ed/e3/26ede311-5273-5927-3e41-deabd08f720f/5060421566818_cover.jpg/600x600bb.jpg",
+    "dateAdded": "2016-11-18T06:43:54Z",
+    "genre": "Electronic",
+    "id": 1151157609,
+    "name": "Woman",
+    "releaseDate": "2016-11-18",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1151157609"
+  },
+  {
+    "artistName": "Lissie",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/31/10/18/311018ff-8cf3-c6fb-c696-c8d03aaa9ffc/886445619898.jpg/600x600bb.jpg",
+    "dateAdded": "2017-11-25T04:58:08Z",
+    "genre": "Alternative",
+    "id": 1059590216,
+    "name": "My Wild West",
+    "releaseDate": "2016-02-12",
+    "trackCount": 12,
+    "url": "https://music.apple.com/us/album/1059590216"
+  },
+  {
+    "artistName": "M83",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/93/62/7b936225-1584-4fa6-81e2-def04d03518e/724596964064.jpg/600x600bb.jpg",
+    "dateAdded": "2016-04-08T20:02:59Z",
+    "genre": "Electronic",
+    "name": "Junk",
+    "releaseDate": "2016-03-01",
+    "trackCount": 15,
+    "url": ""
+  },
+  {
+    "artistName": "Mitski",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ee/82/7aee8209-a778-109f-0a98-bb415bc8e95d/656605142364.jpg/600x600bb.jpg",
+    "dateAdded": "2021-11-18T22:34:30Z",
+    "genre": "Indie Rock",
+    "id": 1087128495,
+    "name": "Puberty 2",
+    "releaseDate": "2016-06-17",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1087128495"
+  },
+  {
+    "artistName": "Oddisee",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/e0/db/aae0db60-44be-ed84-f678-f16839a19a4d/103829.jpg/600x600bb.jpg",
+    "dateAdded": "2016-05-13T07:57:08Z",
+    "genre": "Hip-Hop/Rap",
+    "name": "The Odd Tape",
+    "releaseDate": "2016-05-13",
+    "trackCount": 12,
+    "url": ""
+  },
+  {
+    "artistName": "The Radio Dept.",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/28/d8/05/28d8057f-98f3-8b5a-aa95-445bbd4ea853/07332233601581.rgb.jpg/600x600bb.jpg",
+    "dateAdded": "2016-10-21T08:31:59Z",
+    "genre": "Electronic",
+    "id": 1443993880,
+    "name": "Running out of Love",
+    "releaseDate": "2016-10-21",
+    "trackCount": 10,
+    "url": "https://music.apple.com/us/album/1443993880"
+  },
+  {
+    "artistName": "Radiohead",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b7/f2/5d/b7f25d91-4320-47c8-146a-6f84d5bc7e78/cover.jpg/600x600bb.jpg",
+    "dateAdded": "2016-05-09T20:00:51Z",
+    "genre": "Alternative",
+    "id": 1111577743,
+    "name": "A Moon Shaped Pool",
+    "releaseDate": "2016-05-08",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1111577743"
+  },
+  {
+    "artistName": "Run The Jewels",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/f0/87/59f087e0-96a6-5359-7fac-96f9dfaa93f3/886446293301.png/600x600bb.jpg",
+    "dateAdded": "2016-12-27T06:05:08Z",
+    "genre": "Hip-Hop",
+    "name": "Run the Jewels 3",
+    "releaseDate": "2016-12-24",
+    "trackCount": 14,
+    "url": ""
+  },
+  {
+    "artistName": "Tennis",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/d3/45/9bd345fc-4abb-f3b8-f8e5-12025893fc2d/886446299426.png/600x600bb.jpg",
+    "dateAdded": "2017-03-10T06:38:58Z",
+    "genre": "Alternative",
+    "name": "Yours Conditionally",
+    "releaseDate": "2016-12-02",
+    "trackCount": 10,
+    "url": ""
+  },
+  {
+    "artistName": "Thrice",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/b3/a6/87/b3a68769-ca17-e81d-968a-acb12b7d0815/OBJECT_PROXY35705176-e6c6-4660-8fca-1e73bae745fd_KEY_FRAME_OUTPUT_0_OBJECT_PROXY35705176-e6c6-4660-8fca-1e73bae745fd.png/600x600bb.jpg",
+    "dateAdded": "2024-01-23T18:23:35Z",
+    "genre": "Rock",
+    "id": 1710150824,
+    "name": "To Be Everywhere Is to Be Nowhere",
+    "releaseDate": "2016-05-27",
+    "trackCount": 11,
+    "url": "https://music.apple.com/us/album/1710150824"
+  },
+  {
+    "artistName": "Touché Amoré",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/07/48/d5/0748d5ff-bd29-c947-66ad-5d4e5c603072/Job330fc7c9-332f-4dce-93aa-4f3487f6a1e4-171460759-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_333894992_1827499383-Time1720464714756.png/600x600bb.jpg",
+    "dateAdded": "2016-09-29T00:32:40Z",
+    "genre": "Rock",
+    "id": 1485064237,
+    "name": "Stage Four (Deluxe Edition)",
+    "releaseDate": "2016-09-16",
+    "trackCount": 12,
+    "url": "https://music.apple.com/us/album/1485064237"
+  }
+]
