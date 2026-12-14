@@ -370,6 +370,36 @@
 }
 
 @layer components {
+  .albums header p {
+    display: none;
+  }
+
+  .albums__view {
+
+    &-option {
+      cursor: pointer;
+
+      >* {
+        grid-area: 1/1;
+      }
+
+      >input {
+        appearance: none;
+        cursor: pointer;
+        margin: 0;
+      }
+
+      >span {
+        pointer-events: none;
+      }
+
+      &:has(input:checked) {
+        background-color: var(--color__contrast--adaptive);
+        color: var(--color__base);
+      }
+    }
+  }
+
   .album {
     text-decoration: none;
 
@@ -412,10 +442,15 @@
       margin: 0;
       max-block-size: 100dvh;
       max-inline-size: 100dvw;
+      opacity: 0;
       padding-block: var(--size__l);
       padding-inline: var(--gutter);
       position: fixed;
       touch-action: pan-y;
+
+      @media (prefers-reduced-motion: no-preference) {
+        transition: opacity 180ms ease;
+      }
 
       &::backdrop {
         background: color-mix(in srgb, var(--color__contrast), transparent 20%);
@@ -429,6 +464,7 @@
         align-items: center;
         background: transparent;
         display: grid;
+        opacity: 1;
         justify-items: center;
       }
 
@@ -514,6 +550,50 @@
             color: var(--color__highlight)
           }
         }
+      }
+    }
+  }
+
+  .albums--grid {
+    .album__details:not(:modal) {
+      display: none;
+    }
+  }
+
+  .albums--list {
+    grid-template-columns: minmax(0, 1fr);
+
+    .album__cover {
+      display: none;
+    }
+
+    .album__details:not(:modal) {
+      backdrop-filter: none;
+      background: transparent;
+      block-size: auto;
+      display: block;
+      inline-size: 100%;
+      inset: auto;
+      max-block-size: none;
+      max-inline-size: none;
+      opacity: 1;
+      overflow: visible;
+      padding: 0;
+      position: static;
+
+      @starting-style {
+        opacity: 0;
+      }
+
+      .album__details--content {
+        box-shadow: none;
+        max-block-size: none;
+        max-inline-size: none;
+        padding-inline: 0;
+      }
+
+      nav {
+        display: none;
       }
     }
   }

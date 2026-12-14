@@ -7,6 +7,22 @@ layout: base.webc
 <script>
   let previousDocumentOverflow;
 
+  function setAlbumsView(view) {
+    if (view !== 'grid' && view !== 'list') {
+      return;
+    }
+
+    const albums = document.querySelector('.albums--grid, .albums--list');
+    albums.classList.toggle('albums--grid', view === 'grid');
+    albums.classList.toggle('albums--list', view === 'list');
+  }
+
+  document.addEventListener('change', (event) => {
+    if (event.target.name === 'albums-view') {
+      setAlbumsView(event.target.value);
+    }
+  });
+
   function lockDocumentScroll() {
     if (previousDocumentOverflow === undefined) {
       previousDocumentOverflow = document.documentElement.style.overflow;

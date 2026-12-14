@@ -6,7 +6,7 @@
       loading="eager" />
   </button>
 
-  <dialog :id="`album-${album.id}`" class="album__details" :aria-labelledby="`album-title-${album.id}`">
+  <dialog :id="`album-${album.id}`" class="album__details" :aria-labelledby="`album-title-${album.id}`" tabindex="-1">
     <section
       class="album__details--content color__bg--contrast shadow flow__grid flow__gap--s flow__align--block-center padding__m radius__m">
       <nav class="flow__flex flow__align--block-center flow__align--inline-end">
@@ -44,16 +44,20 @@
 
 <script>
   document.addEventListener('DOMContentLoaded', () => {
-    // Only the grid cover is interactive; modal artwork stays still.
-    const albumCovers = document.querySelectorAll('.album__cover img');
+    const albumCovers = document.querySelectorAll('.album__cover img, .album__details--content img');
 
     albumCovers.forEach(img => {
+      const listArtwork = img.closest('.album__details--content');
       let originalShadow;
 
       img.style.transition = 'transform 0.3s ease, box-shadow 0.3s ease';
       img.style.transformStyle = 'preserve-3d';
 
       img.addEventListener('mousemove', e => {
+        if (listArtwork && !img.closest('.albums--list')) {
+          return;
+        }
+
         const rect = img.getBoundingClientRect();
         const x = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
         const y = ((e.clientY - rect.top) / rect.height - 0.5) * 2;

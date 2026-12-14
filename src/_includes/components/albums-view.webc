@@ -1,0 +1,17 @@
+<fieldset class="albums__view color__bg--base--light flow__inline flow__align--block-center padding__xxs radius__s"
+  aria-label="Album view">
+  <label class="albums__view-option color__type--base--mid flow__grid flow__align--block-center padding__xs radius__s">
+    <input type="radio" name="albums-view" value="grid" aria-label="Grid view" checked
+      class="flow__size--block-l flow__size--inline-l radius__s">
+    <span class="flow__inline flow__align--block-center flow__align--inline-center">
+      <icon name="grid" webc:nokeep></icon>
+    </span>
+  </label>
+  <label class="albums__view-option color__type--base--mid flow__grid flow__align--block-center padding__xs radius__s">
+    <input type="radio" name="albums-view" value="list" aria-label="List view"
+      class="flow__size--block-l flow__size--inline-l radius__s">
+    <span class="flow__inline flow__align--block-center flow__align--inline-center">
+      <icon name="list" webc:nokeep></icon>
+    </span>
+  </label>
+</fieldset>
