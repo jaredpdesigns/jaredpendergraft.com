@@ -1,16 +1,5 @@
 [
   {
-    "artistName": "81355",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/20/0a/bd/200abd1b-e958-3701-4409-29a75964923b/Job6e0af5b2-f63f-489a-b0ba-ddbe08027a79-190427390-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_372911954_2125349690-Time1744830235467.png/600x600bb.jpg",
-    "dateAdded": "2025-08-13T00:16:17Z",
-    "genre": "Alternative",
-    "id": 1804194627,
-    "name": "Bad Dogs",
-    "releaseDate": "2025-07-11",
-    "trackCount": 11,
-    "url": "https://music.apple.com/us/album/1804194627"
-  },
-  {
     "artistName": "AFI",
     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/c2/52/b1/c252b130-1efb-b100-b8aa-9dc1a7cc7d77/Job4e218e1e-3709-4238-af80-a7e410d77f56-203206639-PreviewImage_Preview_Image_Intermediate_nonvideo_sdr_397339741_2339793664-Time1757950452833.png/600x600bb.jpg",
     "dateAdded": "2025-10-03T04:11:00Z",
@@ -229,17 +218,6 @@
     "releaseDate": "2025-01-17",
     "trackCount": 10,
     "url": "https://music.apple.com/us/album/1743438405"
-  },
-  {
-    "artistName": "Electric Six",
-    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/43/23/9f4323c6-e133-327f-8128-b1678817030f/191404137352.png/600x600bb.jpg",
-    "dateAdded": "2025-02-28T05:20:24Z",
-    "genre": "Alternative",
-    "id": 1786432139,
-    "name": "Fire (21st Anniversary Expanded Edition)",
-    "releaseDate": "2025-02-28",
-    "trackCount": 40,
-    "url": "https://music.apple.com/us/album/1786432139"
   },
   {
     "artistName": "Ezra Furman",
