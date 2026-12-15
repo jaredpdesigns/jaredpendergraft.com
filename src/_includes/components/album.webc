@@ -38,6 +38,12 @@
           <icon name="add" webc:nokeep></icon> Add to Your Library
         </a>
       </div>
+      <footer>
+        <p class="color__type--base--mid margin__block-start--m type__align--center type__size--xs-s--fluid">
+          (Use your arrow
+          keys or swipe to navigate between
+          different albums)</p>
+      </footer>
     </section>
   </dialog>
 </section>

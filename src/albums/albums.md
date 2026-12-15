@@ -20,6 +20,6 @@ layout: albums.webc
 
 <albums-nav :albums="albums" :current-year="yearData.year" webc:nokeep></albums-nav>
 
-<section class="albums albums--grid flow__align--block-start flow__grid flow__grid--columns-auto flow__gap--m">
+<section class="albums albums--list flow__align--block-start flow__grid flow__grid--columns-auto flow__gap--m">
 <album webc:for="(album, index) of yearData.albums" :album="album" webc:nokeep></album>
 </section>

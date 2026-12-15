@@ -502,6 +502,10 @@
             padding: var(--size__l);
           }
         }
+
+        footer {
+          grid-column: 1/-1;
+        }
       }
     }
 
@@ -590,6 +594,10 @@
         max-block-size: none;
         max-inline-size: none;
         padding-inline: 0;
+
+        footer {
+          display: none;
+        }
       }
 
       nav {
